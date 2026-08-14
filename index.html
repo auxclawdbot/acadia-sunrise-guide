@@ -1,0 +1,1761 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07121f">
+  <meta name="description" content="A seasonal field guide to sunrise at Cadillac Mountain in Acadia National Park, with researched tradeoffs and 2026 reservation details.">
+  <meta property="og:title" content="Acadia Before Daybreak">
+  <meta property="og:description" content="When to go for sunrise, from fog-softened summer to October's first light.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://auxclawdbot.github.io/acadia-sunrise-guide/social-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Acadia Before Daybreak · A Sunrise Field Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #07121f;
+      --ink-soft: #11273a;
+      --paper: #f2eddf;
+      --paper-soft: #ded8c8;
+      --line: rgba(242, 237, 223, 0.18);
+      --muted: #9eacb4;
+      --accent: #ff8b62;
+      --accent-2: #f9c77a;
+      --sea: #2b7282;
+      --good: #90c4a7;
+      --bad: #e29586;
+      --shadow: 0 24px 80px rgba(0, 0, 0, 0.34);
+      --radius: 24px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--ink);
+    }
+
+    body {
+      margin: 0;
+      color: var(--paper);
+      background:
+        radial-gradient(circle at 85% 12%, rgba(43, 114, 130, 0.16), transparent 28rem),
+        linear-gradient(180deg, #07121f 0%, #0a1724 38%, #07121f 100%);
+      font-family: "Commissioner", sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: 20;
+      opacity: 0.045;
+      pointer-events: none;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.8'/%3E%3C/svg%3E");
+    }
+
+    a {
+      color: inherit;
+    }
+
+    button {
+      color: inherit;
+      font: inherit;
+    }
+
+    .skip-link {
+      position: fixed;
+      top: -100px;
+      left: 1rem;
+      z-index: 100;
+      padding: 0.7rem 1rem;
+      color: var(--ink);
+      background: var(--paper);
+      border-radius: 999px;
+      transition: top 160ms ease;
+    }
+
+    .skip-link:focus {
+      top: 1rem;
+    }
+
+    .shell {
+      width: min(1180px, calc(100% - 40px));
+      margin-inline: auto;
+    }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      margin: 0;
+      color: var(--accent-2);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      line-height: 1.2;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background: currentColor;
+    }
+
+    .site-head {
+      position: absolute;
+      inset: 0 0 auto;
+      z-index: 10;
+      padding: 26px 0;
+    }
+
+    .site-head__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.8rem;
+      color: var(--paper);
+      text-decoration: none;
+    }
+
+    .brand__mark {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      place-items: center;
+      border: 1px solid rgba(242, 237, 223, 0.34);
+      border-radius: 50%;
+      background: rgba(7, 18, 31, 0.38);
+      backdrop-filter: blur(12px);
+    }
+
+    .brand__mark svg {
+      width: 23px;
+      height: 23px;
+    }
+
+    .brand__name {
+      font-family: "Fraunces", serif;
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .head-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+    }
+
+    .ghost-button,
+    .solid-button {
+      display: inline-flex;
+      min-height: 42px;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.62rem 1rem;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      transition: transform 180ms ease, background 180ms ease, border-color 180ms ease;
+    }
+
+    .ghost-button {
+      border: 1px solid rgba(242, 237, 223, 0.28);
+      background: rgba(7, 18, 31, 0.36);
+      backdrop-filter: blur(14px);
+    }
+
+    .solid-button {
+      border: 1px solid var(--accent);
+      color: var(--ink);
+      background: var(--accent);
+      text-decoration: none;
+    }
+
+    .ghost-button:hover,
+    .solid-button:hover {
+      transform: translateY(-2px);
+    }
+
+    .hero {
+      position: relative;
+      display: grid;
+      min-height: 860px;
+      align-items: end;
+      isolation: isolate;
+      overflow: hidden;
+    }
+
+    #dawnCanvas {
+      position: absolute;
+      inset: 0;
+      z-index: -3;
+      width: 100%;
+      height: 100%;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        linear-gradient(90deg, rgba(5, 13, 23, 0.82) 0%, rgba(5, 13, 23, 0.44) 44%, rgba(5, 13, 23, 0.08) 72%),
+        linear-gradient(0deg, #07121f 0%, transparent 35%);
+      pointer-events: none;
+    }
+
+    .hero__content {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(290px, 0.55fr);
+      gap: clamp(2rem, 8vw, 8rem);
+      align-items: end;
+      padding: 150px 0 78px;
+    }
+
+    .hero h1 {
+      max-width: 780px;
+      margin: 1.25rem 0 1.35rem;
+      font-family: "Fraunces", serif;
+      font-size: clamp(4.4rem, 9.4vw, 8.8rem);
+      font-weight: 600;
+      letter-spacing: -0.065em;
+      line-height: 0.84;
+      text-wrap: balance;
+    }
+
+    .hero h1 em {
+      color: var(--accent);
+      font-style: normal;
+    }
+
+    .hero__dek {
+      max-width: 610px;
+      margin: 0;
+      color: #d3d8d7;
+      font-size: clamp(1rem, 1.8vw, 1.2rem);
+      line-height: 1.65;
+      text-wrap: pretty;
+    }
+
+    .hero__meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 2rem;
+    }
+
+    .meta-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.62rem 0.82rem;
+      border: 1px solid rgba(242, 237, 223, 0.18);
+      border-radius: 999px;
+      color: #d9dedc;
+      background: rgba(7, 18, 31, 0.34);
+      font-size: 0.75rem;
+      letter-spacing: 0.025em;
+      backdrop-filter: blur(14px);
+    }
+
+    .meta-chip i {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 14px var(--accent);
+    }
+
+    .verdict {
+      position: relative;
+      overflow: hidden;
+      padding: 26px;
+      border: 1px solid rgba(242, 237, 223, 0.2);
+      border-radius: var(--radius);
+      background: rgba(6, 17, 29, 0.6);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(24px);
+    }
+
+    .verdict::before {
+      content: "";
+      position: absolute;
+      top: -90px;
+      right: -80px;
+      width: 180px;
+      height: 180px;
+      border: 1px solid rgba(249, 199, 122, 0.28);
+      border-radius: 50%;
+      box-shadow: 0 0 0 22px rgba(249, 199, 122, 0.05), 0 0 0 44px rgba(249, 199, 122, 0.03);
+    }
+
+    .verdict__score {
+      display: flex;
+      align-items: baseline;
+      gap: 0.35rem;
+      margin-top: 1.2rem;
+    }
+
+    .verdict__score strong {
+      font-family: "Fraunces", serif;
+      font-size: 4rem;
+      font-weight: 600;
+      letter-spacing: -0.06em;
+      line-height: 1;
+    }
+
+    .verdict__score span {
+      color: var(--muted);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+    }
+
+    .verdict h2 {
+      margin: 1rem 0 0.55rem;
+      font-family: "Fraunces", serif;
+      font-size: 1.65rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.12;
+    }
+
+    .verdict p {
+      margin: 0;
+      color: #b9c3c5;
+      font-size: 0.88rem;
+    }
+
+    .verdict__line {
+      height: 4px;
+      margin-top: 1.25rem;
+      overflow: hidden;
+      border-radius: 999px;
+      background: rgba(242, 237, 223, 0.12);
+    }
+
+    .verdict__line span {
+      display: block;
+      width: 96%;
+      height: 100%;
+      border-radius: inherit;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      box-shadow: 0 0 20px var(--accent);
+    }
+
+    .section {
+      padding: 100px 0;
+    }
+
+    .section--paper {
+      color: var(--ink);
+      background:
+        linear-gradient(rgba(23, 47, 58, 0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(23, 47, 58, 0.045) 1px, transparent 1px),
+        var(--paper);
+      background-size: 40px 40px;
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(280px, 0.55fr);
+      gap: 2rem;
+      align-items: end;
+      margin-bottom: 48px;
+    }
+
+    .section-head h2 {
+      max-width: 760px;
+      margin: 1rem 0 0;
+      font-family: "Fraunces", serif;
+      font-size: clamp(2.6rem, 5.6vw, 5.2rem);
+      font-weight: 600;
+      letter-spacing: -0.052em;
+      line-height: 0.98;
+      text-wrap: balance;
+    }
+
+    .section-head > p {
+      margin: 0;
+      color: #637079;
+      font-size: 0.95rem;
+      line-height: 1.75;
+    }
+
+    .season-tabs {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(138px, 1fr));
+      gap: 10px;
+      margin-bottom: 28px;
+      padding-bottom: 6px;
+      overflow-x: auto;
+      scrollbar-color: #78909b transparent;
+    }
+
+    .season-tab {
+      min-width: 138px;
+      padding: 14px 15px;
+      border: 1px solid rgba(7, 18, 31, 0.16);
+      border-radius: 16px;
+      color: #4d5d66;
+      background: rgba(255, 255, 255, 0.25);
+      cursor: pointer;
+      text-align: left;
+      transition: transform 180ms ease, color 180ms ease, background 180ms ease, border-color 180ms ease;
+    }
+
+    .season-tab:hover {
+      transform: translateY(-2px);
+      color: var(--ink);
+      border-color: rgba(7, 18, 31, 0.4);
+    }
+
+    .season-tab span,
+    .season-tab strong {
+      display: block;
+    }
+
+    .season-tab span {
+      margin-bottom: 0.35rem;
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+    }
+
+    .season-tab strong {
+      font-family: "Fraunces", serif;
+      font-size: 1rem;
+      font-weight: 600;
+      line-height: 1.1;
+    }
+
+    .season-tab[aria-selected="true"] {
+      color: var(--paper);
+      border-color: var(--ink);
+      background: var(--ink);
+      box-shadow: 0 14px 28px rgba(7, 18, 31, 0.14);
+    }
+
+    .season-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .season-card {
+      position: relative;
+      display: grid;
+      grid-column: span 6;
+      grid-template-columns: 0.66fr 1.34fr;
+      min-height: 330px;
+      overflow: hidden;
+      border: 1px solid rgba(7, 18, 31, 0.13);
+      border-radius: 26px;
+      background: rgba(248, 245, 235, 0.8);
+      box-shadow: 0 16px 50px rgba(32, 49, 56, 0.06);
+      transition: transform 240ms ease, border-color 240ms ease, box-shadow 240ms ease;
+    }
+
+    .season-card:hover,
+    .season-card.is-active {
+      transform: translateY(-4px);
+      border-color: color-mix(in srgb, var(--season-color), #07121f 18%);
+      box-shadow: 0 24px 60px rgba(32, 49, 56, 0.12);
+    }
+
+    .season-card__stamp {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 24px;
+      color: var(--paper);
+      background:
+        radial-gradient(circle at 70% 25%, color-mix(in srgb, var(--season-color), white 18%) 0 3%, transparent 4%),
+        linear-gradient(155deg, color-mix(in srgb, var(--season-color), #07121f 24%), #0a1a27 78%);
+    }
+
+    .season-card__stamp small {
+      font-size: 0.64rem;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+
+    .season-card__stamp time {
+      font-family: "Fraunces", serif;
+      font-size: clamp(2.1rem, 4.2vw, 3.7rem);
+      font-weight: 600;
+      letter-spacing: -0.055em;
+      line-height: 0.9;
+    }
+
+    .season-card__stamp time span {
+      display: block;
+      margin-top: 0.6rem;
+      font-family: "Commissioner", sans-serif;
+      font-size: 0.64rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      line-height: 1.3;
+      text-transform: uppercase;
+    }
+
+    .season-card__body {
+      display: flex;
+      flex-direction: column;
+      padding: 25px;
+    }
+
+    .season-card__title-row {
+      display: flex;
+      align-items: start;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .season-card h3 {
+      max-width: 300px;
+      margin: 0;
+      font-family: "Fraunces", serif;
+      font-size: 1.55rem;
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      line-height: 1.08;
+    }
+
+    .rating {
+      display: grid;
+      min-width: 44px;
+      height: 44px;
+      place-items: center;
+      border: 1px solid rgba(7, 18, 31, 0.16);
+      border-radius: 50%;
+      font-size: 0.72rem;
+      font-weight: 700;
+    }
+
+    .season-card__take {
+      margin: 0.8rem 0 1.1rem;
+      color: #5c6b72;
+      font-size: 0.84rem;
+      line-height: 1.55;
+    }
+
+    .pros-cons {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 13px;
+      margin-top: auto;
+    }
+
+    .pros-cons h4 {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      margin: 0 0 0.45rem;
+      font-size: 0.66rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .pros-cons h4::before {
+      content: "+";
+      display: grid;
+      width: 18px;
+      height: 18px;
+      place-items: center;
+      border-radius: 50%;
+      color: #22583f;
+      background: #cce2d4;
+      line-height: 1;
+    }
+
+    .pros-cons .cons h4::before {
+      content: "−";
+      color: #7a332d;
+      background: #edd0ca;
+    }
+
+    .pros-cons ul {
+      display: grid;
+      gap: 0.36rem;
+      margin: 0;
+      padding: 0;
+      color: #4e5e65;
+      font-size: 0.75rem;
+      line-height: 1.42;
+      list-style: none;
+    }
+
+    .pros-cons li {
+      position: relative;
+      padding-left: 0.8rem;
+    }
+
+    .pros-cons li::before {
+      content: "";
+      position: absolute;
+      top: 0.55em;
+      left: 0;
+      width: 3px;
+      height: 3px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    .compare-note {
+      margin: 1.1rem 0 0;
+      color: #6a787f;
+      font-size: 0.72rem;
+    }
+
+    .decision-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr 0.85fr;
+      grid-template-rows: auto auto;
+      gap: 16px;
+    }
+
+    .decision-card {
+      position: relative;
+      min-height: 230px;
+      overflow: hidden;
+      padding: 30px;
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      background: linear-gradient(145deg, rgba(17, 39, 58, 0.8), rgba(8, 22, 34, 0.86));
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.13);
+    }
+
+    .decision-card--feature {
+      grid-row: span 2;
+      min-height: 480px;
+      background:
+        radial-gradient(circle at 78% 18%, rgba(255, 139, 98, 0.32), transparent 22%),
+        linear-gradient(145deg, #183a48, #0a1c2b 68%);
+    }
+
+    .decision-card--wide {
+      grid-column: span 2;
+    }
+
+    .decision-card__number {
+      display: block;
+      margin-bottom: 2rem;
+      color: var(--accent-2);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .decision-card h3 {
+      max-width: 430px;
+      margin: 0 0 0.9rem;
+      font-family: "Fraunces", serif;
+      font-size: clamp(1.75rem, 3.7vw, 3.6rem);
+      font-weight: 600;
+      letter-spacing: -0.045em;
+      line-height: 1;
+      text-wrap: balance;
+    }
+
+    .decision-card:not(.decision-card--feature) h3 {
+      font-size: clamp(1.45rem, 2.3vw, 2.15rem);
+    }
+
+    .decision-card p {
+      max-width: 540px;
+      margin: 0;
+      color: #b4c0c4;
+      font-size: 0.86rem;
+    }
+
+    .first-light-orbit {
+      position: absolute;
+      right: -90px;
+      bottom: -90px;
+      width: 280px;
+      height: 280px;
+      border: 1px solid rgba(255, 139, 98, 0.24);
+      border-radius: 50%;
+      box-shadow:
+        0 0 0 32px rgba(255, 139, 98, 0.055),
+        0 0 0 64px rgba(255, 139, 98, 0.035),
+        0 0 90px rgba(255, 139, 98, 0.16);
+    }
+
+    .first-light-orbit::after {
+      content: "";
+      position: absolute;
+      top: 36px;
+      left: 18px;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 26px var(--accent);
+    }
+
+    .playbook {
+      display: grid;
+      grid-template-columns: 0.82fr 1.18fr;
+      gap: clamp(2.5rem, 7vw, 8rem);
+      align-items: start;
+    }
+
+    .playbook__sticky {
+      position: sticky;
+      top: 28px;
+    }
+
+    .playbook h2 {
+      margin: 1rem 0 1.4rem;
+      font-family: "Fraunces", serif;
+      font-size: clamp(2.7rem, 5.4vw, 5rem);
+      font-weight: 600;
+      letter-spacing: -0.055em;
+      line-height: 0.95;
+    }
+
+    .playbook__intro {
+      color: #aab6ba;
+      font-size: 0.92rem;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 0;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      counter-reset: playbook;
+    }
+
+    .timeline li {
+      position: relative;
+      padding: 0 0 48px 62px;
+      counter-increment: playbook;
+    }
+
+    .timeline li::before {
+      content: counter(playbook, decimal-leading-zero);
+      position: absolute;
+      top: 0;
+      left: 0;
+      display: grid;
+      width: 38px;
+      height: 38px;
+      place-items: center;
+      border: 1px solid rgba(242, 237, 223, 0.28);
+      border-radius: 50%;
+      color: var(--accent-2);
+      font-size: 0.65rem;
+      font-weight: 700;
+    }
+
+    .timeline li::after {
+      content: "";
+      position: absolute;
+      top: 43px;
+      bottom: 5px;
+      left: 18px;
+      width: 1px;
+      background: linear-gradient(var(--line), transparent);
+    }
+
+    .timeline li:last-child::after {
+      display: none;
+    }
+
+    .timeline time {
+      display: block;
+      margin-bottom: 0.35rem;
+      color: var(--accent-2);
+      font-size: 0.67rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .timeline h3 {
+      margin: 0 0 0.5rem;
+      font-family: "Fraunces", serif;
+      font-size: 1.5rem;
+      font-weight: 600;
+      letter-spacing: -0.025em;
+    }
+
+    .timeline p {
+      margin: 0;
+      color: #a7b4b9;
+      font-size: 0.84rem;
+    }
+
+    .source-box {
+      margin-top: 26px;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      color: #aab5b8;
+      background: rgba(17, 39, 58, 0.38);
+      font-size: 0.77rem;
+    }
+
+    .source-box strong {
+      color: var(--paper);
+    }
+
+    .sources {
+      display: grid;
+      grid-template-columns: 0.72fr 1.28fr;
+      gap: 3rem;
+      align-items: start;
+    }
+
+    .sources h2 {
+      margin: 1rem 0 0;
+      font-family: "Fraunces", serif;
+      font-size: clamp(2.4rem, 4.5vw, 4.2rem);
+      font-weight: 600;
+      letter-spacing: -0.05em;
+      line-height: 0.98;
+    }
+
+    .source-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .source-link {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      gap: 1rem;
+      align-items: center;
+      padding: 16px;
+      border: 1px solid rgba(7, 18, 31, 0.15);
+      border-radius: 16px;
+      color: var(--ink);
+      background: rgba(255, 255, 255, 0.24);
+      text-decoration: none;
+      transition: transform 180ms ease, background 180ms ease;
+    }
+
+    .source-link:hover {
+      transform: translateX(4px);
+      background: rgba(255, 255, 255, 0.58);
+    }
+
+    .source-link__index {
+      color: #697982;
+      font-size: 0.66rem;
+      font-weight: 700;
+    }
+
+    .source-link strong,
+    .source-link small {
+      display: block;
+    }
+
+    .source-link strong {
+      font-family: "Fraunces", serif;
+      font-size: 1.02rem;
+      font-weight: 600;
+    }
+
+    .source-link small {
+      margin-top: 0.2rem;
+      color: #68777e;
+      font-size: 0.68rem;
+    }
+
+    .source-link__arrow {
+      font-size: 1.1rem;
+    }
+
+    footer {
+      padding: 36px 0 48px;
+      color: #85969e;
+      background: var(--paper);
+      font-size: 0.72rem;
+    }
+
+    .footer__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-top: 24px;
+      border-top: 1px solid rgba(7, 18, 31, 0.13);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 650ms ease, transform 650ms ease;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--accent-2);
+      outline-offset: 3px;
+    }
+
+    @media (max-width: 920px) {
+      .hero {
+        min-height: 820px;
+      }
+
+      .hero__content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding-bottom: 46px;
+      }
+
+      .hero h1 {
+        font-size: clamp(4.1rem, 15vw, 7.2rem);
+      }
+
+      .verdict {
+        max-width: 430px;
+      }
+
+      .section-head,
+      .playbook,
+      .sources {
+        grid-template-columns: 1fr;
+      }
+
+      .season-card {
+        grid-column: span 12;
+      }
+
+      .decision-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .decision-card--feature {
+        grid-column: span 2;
+        grid-row: auto;
+        min-height: 380px;
+      }
+
+      .playbook__sticky {
+        position: static;
+      }
+    }
+
+    @media (max-width: 620px) {
+      .shell {
+        width: min(100% - 26px, 1180px);
+      }
+
+      .site-head {
+        padding: 17px 0;
+      }
+
+      .brand__name,
+      .head-actions .ghost-button {
+        display: none;
+      }
+
+      .hero {
+        min-height: 830px;
+      }
+
+      .hero::after {
+        background:
+          linear-gradient(0deg, #07121f 0%, rgba(5, 13, 23, 0.42) 55%, rgba(5, 13, 23, 0.22) 100%);
+      }
+
+      .hero__content {
+        padding-top: 118px;
+      }
+
+      .hero h1 {
+        margin-top: 0.9rem;
+        font-size: clamp(3.8rem, 20vw, 6rem);
+        line-height: 0.86;
+      }
+
+      .hero__dek {
+        font-size: 0.94rem;
+      }
+
+      .meta-chip:nth-child(3) {
+        display: none;
+      }
+
+      .verdict {
+        padding: 21px;
+      }
+
+      .verdict__score strong {
+        font-size: 3.2rem;
+      }
+
+      .section {
+        padding: 74px 0;
+      }
+
+      .section-head {
+        gap: 1.15rem;
+        margin-bottom: 34px;
+      }
+
+      .season-card {
+        grid-template-columns: 1fr;
+      }
+
+      .season-card__stamp {
+        min-height: 150px;
+      }
+
+      .season-card__stamp time {
+        font-size: 2.65rem;
+      }
+
+      .pros-cons {
+        grid-template-columns: 1fr;
+      }
+
+      .decision-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .decision-card,
+      .decision-card--feature,
+      .decision-card--wide {
+        grid-column: auto;
+        min-height: 260px;
+      }
+
+      .timeline li {
+        padding-left: 54px;
+      }
+
+      .footer__inner {
+        align-items: start;
+        flex-direction: column;
+      }
+    }
+
+    @media print {
+      body {
+        color: #111;
+        background: white;
+      }
+
+      .site-head,
+      #dawnCanvas,
+      .hero::after,
+      .season-tabs,
+      .head-actions,
+      .first-light-orbit {
+        display: none;
+      }
+
+      .hero {
+        min-height: auto;
+      }
+
+      .hero__content,
+      .section {
+        padding: 32px 0;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+
+      .hero__content,
+      .section-head,
+      .playbook,
+      .sources {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1,
+      .hero h1 em,
+      .eyebrow,
+      .hero__dek,
+      .verdict,
+      .decision-card,
+      .decision-card p {
+        color: #111;
+      }
+
+      .verdict,
+      .decision-card {
+        background: white;
+        box-shadow: none;
+      }
+
+      .season-card {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#comparison">Skip to the comparison</a>
+
+  <header class="site-head">
+    <div class="shell site-head__inner">
+      <a class="brand" href="#top" aria-label="Acadia Before Daybreak, return to top">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M3 17.5 8.3 11l2.4 2.7L14.2 8l6.8 9.5H3Z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/>
+            <path d="M4 20h16M17.5 4.5v2.2M21 8h-2.2M16.2 9.3l1.55-1.55" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand__name">Acadia Before Daybreak</span>
+      </a>
+      <div class="head-actions">
+        <button class="ghost-button" type="button" id="printButton">Print guide</button>
+        <button class="solid-button" type="button" id="shareButton">Share guide</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <canvas id="dawnCanvas" aria-hidden="true"></canvas>
+      <div class="shell hero__content">
+        <div>
+          <p class="eyebrow">Cadillac Mountain · Acadia National Park</p>
+          <h1 id="hero-title">Meet the <em>first light.</em></h1>
+          <p class="hero__dek" id="heroDek">The best all-around sunrise trip is October 7–15: first-in-the-nation bragging rights, near-peak color, a humane alarm, and thinner crowds than summer.</p>
+          <div class="hero__meta" aria-label="Key recommendation facts">
+            <span class="meta-chip"><i></i><span id="heroWindow">October 7–15</span></span>
+            <span class="meta-chip">Sunrise about <strong id="heroTime">6:38–6:48 AM</strong></span>
+            <span class="meta-chip">Plan <strong>2–3 dawns</strong> for weather</span>
+          </div>
+        </div>
+
+        <aside class="verdict" aria-label="Best overall verdict">
+          <p class="eyebrow">Aux verdict</p>
+          <div class="verdict__score"><strong id="heroScore">9.6</strong><span>/ 10</span></div>
+          <h2 id="heroLabel">October's first-light window</h2>
+          <p id="heroVerdict">Cold enough to feel earned. Colorful enough to look impossible. Late enough to avoid a 3:30 AM mutiny.</p>
+          <div class="verdict__line" aria-hidden="true"><span id="scoreLine"></span></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="comparison" aria-labelledby="comparison-title">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">The seasonal ledger</p>
+            <h2 id="comparison-title">Six ways to chase the same sun.</h2>
+          </div>
+          <p>Tap a season to shift the sky above. Sunrise times are approximate for Bar Harbor in 2026; the summit's elevation can reveal the sun a few minutes earlier. Fog, cloud, and road conditions always get the final vote.</p>
+        </div>
+
+        <div class="season-tabs reveal" role="tablist" aria-label="Preview a season in the sunrise scene">
+          <button class="season-tab" type="button" role="tab" aria-selected="false" data-season="spring"><span>01 · Green</span><strong>Late May–mid June</strong></button>
+          <button class="season-tab" type="button" role="tab" aria-selected="false" data-season="midsummer"><span>02 · Full tilt</span><strong>Late June–July</strong></button>
+          <button class="season-tab" type="button" role="tab" aria-selected="false" data-season="late-summer"><span>03 · Soft summer</span><strong>Late Aug–early Sept</strong></button>
+          <button class="season-tab" type="button" role="tab" aria-selected="false" data-season="september"><span>04 · Crisp</span><strong>Mid–late September</strong></button>
+          <button class="season-tab" type="button" role="tab" aria-selected="true" data-season="october"><span>05 · The pick</span><strong>October 7–15</strong></button>
+          <button class="season-tab" type="button" role="tab" aria-selected="false" data-season="late-fall"><span>06 · Wild card</span><strong>Late Oct–November</strong></button>
+        </div>
+
+        <div class="season-grid">
+          <article class="season-card reveal" data-card-season="spring" style="--season-color:#74a998">
+            <div class="season-card__stamp">
+              <small>Late May → mid June</small>
+              <time datetime="04:50">4:47–4:55<span>approx. sunrise</span></time>
+            </div>
+            <div class="season-card__body">
+              <div class="season-card__title-row">
+                <h3>Fresh green, ferocious insects</h3>
+                <span class="rating" aria-label="Rating 7.4 out of 10">7.4</span>
+              </div>
+              <p class="season-card__take">Best for birders and spring texture. The island is waking up, and so are the black flies.</p>
+              <div class="pros-cons">
+                <div class="pros"><h4>Pros</h4><ul><li>Fewer visitors than midsummer</li><li>Warblers, blooms, vivid greens</li></ul></div>
+                <div class="cons"><h4>Cons</h4><ul><li>Black flies peak mid-May to mid-June</li><li>Brutal alarm; changeable cold weather</li></ul></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="season-card reveal" data-card-season="midsummer" style="--season-color:#f1a56f">
+            <div class="season-card__stamp">
+              <small>Late June → July</small>
+              <time datetime="04:45">4:45–5:14<span>approx. sunrise</span></time>
+            </div>
+            <div class="season-card__body">
+              <div class="season-card__title-row">
+                <h3>Maximum park, minimum sleep</h3>
+                <span class="rating" aria-label="Rating 7.1 out of 10">7.1</span>
+              </div>
+              <p class="season-card__take">Everything is open and the days are enormous. The summit, roads, and lodging market know it.</p>
+              <div class="pros-cons">
+                <div class="pros"><h4>Pros</h4><ul><li>Warmest hiking weather</li><li>Full services and longest days</li></ul></div>
+                <div class="cons"><h4>Cons</h4><ul><li>Peak crowds and premium rates</li><li>Fog is common; sunrise is savagely early</li></ul></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="season-card reveal" data-card-season="late-summer" style="--season-color:#e78c6c">
+            <div class="season-card__stamp">
+              <small>Late August → early Sept</small>
+              <time datetime="05:45">5:35–6:02<span>approx. sunrise</span></time>
+            </div>
+            <div class="season-card__body">
+              <div class="season-card__title-row">
+                <h3>Summer, with a tolerable alarm</h3>
+                <span class="rating" aria-label="Rating 8.2 out of 10">8.2</span>
+              </div>
+              <p class="season-card__take">The easiest warm-weather compromise. Still lively, still expensive, markedly less barbaric before coffee.</p>
+              <div class="pros-cons">
+                <div class="pros"><h4>Pros</h4><ul><li>Warmer mornings and ocean days</li><li>Later dawn, lower bug pressure</li></ul></div>
+                <div class="cons"><h4>Cons</h4><ul><li>August and September remain very busy</li><li>Late-summer fog can erase the horizon</li></ul></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="season-card reveal" data-card-season="september" style="--season-color:#d88857">
+            <div class="season-card__stamp">
+              <small>September 15 → 30</small>
+              <time datetime="06:20">6:12–6:29<span>approx. sunrise</span></time>
+            </div>
+            <div class="season-card__body">
+              <div class="season-card__title-row">
+                <h3>The low-drama sweet spot</h3>
+                <span class="rating" aria-label="Rating 8.8 out of 10">8.8</span>
+              </div>
+              <p class="season-card__take">Crisp air, a civilized wake-up, and the first hints of color. September is not a secret, though.</p>
+              <div class="pros-cons">
+                <div class="pros"><h4>Pros</h4><ul><li>Comfortable sunrise timing</li><li>Crisp hiking weather, early color</li></ul></div>
+                <div class="cons"><h4>Cons</h4><ul><li>Still among Acadia's busiest months</li><li>Too early for reliable peak foliage</li></ul></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="season-card reveal is-active" data-card-season="october" style="--season-color:#e16846">
+            <div class="season-card__stamp">
+              <small>October 7 → 15</small>
+              <time datetime="06:43">6:38–6:48<span>approx. sunrise</span></time>
+            </div>
+            <div class="season-card__body">
+              <div class="season-card__title-row">
+                <h3>The complete Acadia sunrise</h3>
+                <span class="rating" aria-label="Rating 9.6 out of 10">9.6</span>
+              </div>
+              <p class="season-card__take">NPS first-light status begins October 7. Downeast foliage typically peaks in October's second week.</p>
+              <div class="pros-cons">
+                <div class="pros"><h4>Pros</h4><ul><li>First-in-the-U.S. distinction</li><li>Peak-ish color and thinner crowds</li></ul></div>
+                <div class="cons"><h4>Cons</h4><ul><li>Summit can be near-freezing and windy</li><li>Foliage and clear skies never guarantee attendance</li></ul></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="season-card reveal" data-card-season="late-fall" style="--season-color:#a66f61">
+            <div class="season-card__stamp">
+              <small>Late October → November</small>
+              <time datetime="06:55">6:10–7:10<span>DST shifts Nov. 1</span></time>
+            </div>
+            <div class="season-card__body">
+              <div class="season-card__title-row">
+                <h3>Quiet, raw, operationally dicey</h3>
+                <span class="rating" aria-label="Rating 5.9 out of 10">5.9</span>
+              </div>
+              <p class="season-card__take">Potentially sublime when Summit Road is open. By winter, the road closes and NPS discourages mountain-trail hiking.</p>
+              <div class="pros-cons">
+                <div class="pros"><h4>Pros</h4><ul><li>Deep quiet and first-light status</li><li>No summit vehicle reservation after Oct. 25</li></ul></div>
+                <div class="cons"><h4>Cons</h4><ul><li>Road and weather closures are real</li><li>Limited services; ice, snow, wind</li></ul></div>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="compare-note">Clock times use 2026 Bar Harbor sunrise tables. Cadillac's 1,530-foot elevation changes the visible horizon slightly. Treat every time as planning guidance, then check the forecast and current park conditions.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="decision-title">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Pick your tradeoff</p>
+            <h2 id="decision-title">There is a right answer. There are also useful backups.</h2>
+          </div>
+          <p>October wins the complete experience. September wins convenience. Summer wins only if the rest of the trip matters more than sunrise.</p>
+        </div>
+
+        <div class="decision-grid">
+          <article class="decision-card decision-card--feature reveal">
+            <span class="decision-card__number">Best overall · Oct 7–15</span>
+            <h3>Color below. First light above.</h3>
+            <p>Stay three nights in Bar Harbor and reserve two sunrise attempts. One cloudy morning is weather. Two is Maine developing a personal grudge.</p>
+            <div class="first-light-orbit" aria-hidden="true"></div>
+          </article>
+          <article class="decision-card reveal">
+            <span class="decision-card__number">Easiest morning · Sep 15–30</span>
+            <h3>Less romance, more sleep.</h3>
+            <p>Around 6:15–6:30 AM, with crisp hiking weather and fewer summer nuisances.</p>
+          </article>
+          <article class="decision-card reveal">
+            <span class="decision-card__number">Warmest trip · Late Aug</span>
+            <h3>Keep the summer itinerary.</h3>
+            <p>Good if sunrise is one item in a full family trip, though crowds and fog remain.</p>
+          </article>
+          <article class="decision-card decision-card--wide reveal">
+            <span class="decision-card__number">Specialist option · Late fall</span>
+            <h3>Only with a live road check and a flexible plan.</h3>
+            <p>Cadillac Summit Road is weather dependent in late fall and typically closes for winter. The peacefulness is real; so is getting skunked by a gate.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section playbook shell" aria-labelledby="playbook-title">
+      <div class="playbook__sticky reveal">
+        <p class="eyebrow">2026 reservation playbook</p>
+        <h2 id="playbook-title">The sunrise begins before Maine.</h2>
+        <p class="playbook__intro">The summit reservation is a $6 timed-entry permit, separate from the park entrance pass. It is required to drive Cadillac Summit Road from May 20 through October 25, 2026.</p>
+        <div class="source-box"><strong>No car reservation?</strong> Hikers and cyclists do not need a summit vehicle reservation. For an easier alternative, NPS suggests sunrise along Ocean Drive.</div>
+      </div>
+
+      <ol class="timeline reveal">
+        <li>
+          <time>90 days before · 10 AM ET</time>
+          <h3>Take the first shot.</h3>
+          <p>NPS releases 30% of sunrise vehicle reservations. Book an attempt for more than one morning if your itinerary permits.</p>
+        </li>
+        <li>
+          <time>Two days before · 10 AM ET</time>
+          <h3>Take the larger second shot.</h3>
+          <p>The remaining 70% is released. Use Recreation.gov directly and save the QR code offline before entering the park.</p>
+        </li>
+        <li>
+          <time>Night before · forecast check</time>
+          <h3>Judge cloud ceiling, not the weather icon.</h3>
+          <p>Low eastern clouds matter more than a generic “partly cloudy” label. Pack layers; Cadillac can be drastically colder and windier than Bar Harbor.</p>
+        </li>
+        <li>
+          <time>About 45–60 minutes before sunrise</time>
+          <h3>Arrive for the color before the sun.</h3>
+          <p>Your sunrise reservation has a 90-minute entry window. Parking is limited, and a reservation does not assign a specific space.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="sources-title">
+      <div class="shell sources">
+        <div class="reveal">
+          <p class="eyebrow">Primary sources</p>
+          <h2 id="sources-title">Receipts from the coast.</h2>
+        </div>
+        <div class="source-list reveal">
+          <a class="source-link" href="https://www.nps.gov/acad/planyourvisit/vehicle_reservations.htm" target="_blank" rel="noreferrer">
+            <span class="source-link__index">01</span><span><strong>Cadillac Summit Road reservations</strong><small>NPS · 2026 dates, release schedule, entry windows, vehicle rules</small></span><span class="source-link__arrow">↗</span>
+          </a>
+          <a class="source-link" href="https://www.nps.gov/acad/planyourvisit/faqs.htm" target="_blank" rel="noreferrer">
+            <span class="source-link__index">02</span><span><strong>Acadia seasonal FAQ</strong><small>NPS · Fog, black flies, fall color, winter conditions</small></span><span class="source-link__arrow">↗</span>
+          </a>
+          <a class="source-link" href="https://www.nps.gov/acad/traffic.htm" target="_blank" rel="noreferrer">
+            <span class="source-link__index">03</span><span><strong>Avoiding peak-season crowds</strong><small>NPS · Congestion months, timing, transport alternatives</small></span><span class="source-link__arrow">↗</span>
+          </a>
+          <a class="source-link" href="https://www.maine.gov/dacf/mfs/projects/fall_foliage/whenandwhere/eastern.html" target="_blank" rel="noreferrer">
+            <span class="source-link__index">04</span><span><strong>Downeast foliage timing</strong><small>Maine Forest Service · Typical peak week for Bar Harbor</small></span><span class="source-link__arrow">↗</span>
+          </a>
+          <a class="source-link" href="https://www.nps.gov/acad/planyourvisit/weather.htm" target="_blank" rel="noreferrer">
+            <span class="source-link__index">05</span><span><strong>Mountain weather</strong><small>NPS · Seasonal temperatures and fast-changing summit conditions</small></span><span class="source-link__arrow">↗</span>
+          </a>
+          <a class="source-link" href="https://www.nps.gov/media/video/view.htm?id=0BC533A1-694E-4A17-AB65-0227A0C2E7F1" target="_blank" rel="noreferrer">
+            <span class="source-link__index">06</span><span><strong>Cadillac's first-light season</strong><small>NPS · October 7 through March 6 distinction</small></span><span class="source-link__arrow">↗</span>
+          </a>
+          <a class="source-link" href="https://www.timeanddate.com/sun/@z-us-04609?month=10" target="_blank" rel="noreferrer">
+            <span class="source-link__index">07</span><span><strong>2026 Bar Harbor sun tables</strong><small>Timeanddate · Approximate local sunrise clock times</small></span><span class="source-link__arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer__inner">
+      <span>Researched August 13, 2026 · Conditions and reservation rules can change.</span>
+      <span>Built for dawn people and the people they drag along.</span>
+    </div>
+  </footer>
+
+  <div class="sr-only" aria-live="polite" id="seasonAnnouncement"></div>
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var seasons = {
+        spring: {
+          window: "Late May–mid June",
+          time: "4:47–4:55 AM",
+          score: "7.4",
+          label: "Spring's green awakening",
+          verdict: "Birdsong, new leaves, fewer people, and black flies with a blood oath.",
+          dek: "Late May to mid-June is Acadia at its freshest: migratory birds, bright greens, and lighter crowds. The sunrise is brutally early and the insects are fully committed.",
+          accent: "#7fc2a8",
+          accent2: "#d8d38a",
+          top: "#071626",
+          horizon: "#759696",
+          sea: "#255c6d",
+          sun: "#f6cf80",
+          sunHeight: 0.50
+        },
+        midsummer: {
+          window: "Late June–July",
+          time: "4:45–5:14 AM",
+          score: "7.1",
+          label: "Maximum park, minimum sleep",
+          verdict: "Warm, fully open, and spectacular. Also crowded, fog-prone, and essentially yesterday.",
+          dek: "Midsummer delivers warm hiking weather, the longest usable days, and the full park experience. It also asks for a 3-something alarm and brings Acadia's densest traffic.",
+          accent: "#ffab72",
+          accent2: "#ffe0a0",
+          top: "#101d34",
+          horizon: "#dd8b76",
+          sea: "#2b6674",
+          sun: "#ffd18a",
+          sunHeight: 0.46
+        },
+        "late-summer": {
+          window: "Late Aug–early Sept",
+          time: "5:35–6:02 AM",
+          score: "8.2",
+          label: "Summer's kinder alarm",
+          verdict: "The best warm-weather bargain: later dawn, fewer bugs, and everything still running.",
+          dek: "Late summer keeps the warm-weather itinerary while moving sunrise past 5:30. Fog and crowds remain credible threats, but the morning no longer feels like an aviation incident.",
+          accent: "#f09473",
+          accent2: "#f8cd8d",
+          top: "#0a1930",
+          horizon: "#bd706e",
+          sea: "#2a6273",
+          sun: "#ffca7b",
+          sunHeight: 0.43
+        },
+        september: {
+          window: "September 15–30",
+          time: "6:12–6:29 AM",
+          score: "8.8",
+          label: "The low-drama sweet spot",
+          verdict: "Crisp air, early color, and an alarm that technically counts as morning.",
+          dek: "Mid-to-late September is the practical pick: crisp hiking weather, early color, and sunrise around 6:15. It is quieter than summer, though September is still one of Acadia's busiest months.",
+          accent: "#de9161",
+          accent2: "#f2c582",
+          top: "#0c1728",
+          horizon: "#a75f5c",
+          sea: "#24576b",
+          sun: "#ffc275",
+          sunHeight: 0.40
+        },
+        october: {
+          window: "October 7–15",
+          time: "6:38–6:48 AM",
+          score: "9.6",
+          label: "October's first-light window",
+          verdict: "Cold enough to feel earned. Colorful enough to look impossible. Late enough to avoid a 3:30 AM mutiny.",
+          dek: "The best all-around sunrise trip is October 7–15: first-in-the-nation bragging rights, near-peak color, a humane alarm, and thinner crowds than summer.",
+          accent: "#ff8b62",
+          accent2: "#f9c77a",
+          top: "#07121f",
+          horizon: "#9d4f54",
+          sea: "#255467",
+          sun: "#ffc36e",
+          sunHeight: 0.37
+        },
+        "late-fall": {
+          window: "Late October–November",
+          time: "6:10–7:10 AM",
+          score: "5.9",
+          label: "The beautiful operational gamble",
+          verdict: "Nearly empty, often exquisite, and fully capable of ending at a closed gate.",
+          dek: "Late fall can be stark and glorious when Cadillac Summit Road is open. Weather closures, limited services, ice, and the approach of the winter road closure make it a specialist choice.",
+          accent: "#bd7b6b",
+          accent2: "#ddc0a0",
+          top: "#0a1320",
+          horizon: "#70545f",
+          sea: "#294a5a",
+          sun: "#efb986",
+          sunHeight: 0.34
+        }
+      };
+
+      var canvas = document.getElementById("dawnCanvas");
+      var ctx = canvas.getContext("2d");
+      var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var active = "october";
+      var targetPalette = paletteFor(seasons[active]);
+      var currentPalette = targetPalette.slice();
+      var stars = [];
+      var width = 0;
+      var height = 0;
+      var dpr = 1;
+      var start = performance.now();
+
+      function hexToRgb(hex) {
+        var raw = hex.replace("#", "");
+        return [
+          parseInt(raw.slice(0, 2), 16),
+          parseInt(raw.slice(2, 4), 16),
+          parseInt(raw.slice(4, 6), 16)
+        ];
+      }
+
+      function paletteFor(season) {
+        return hexToRgb(season.top)
+          .concat(hexToRgb(season.horizon))
+          .concat(hexToRgb(season.sea))
+          .concat(hexToRgb(season.sun))
+          .concat([season.sunHeight]);
+      }
+
+      function rgb(values, offset, alpha) {
+        var value = "rgb(" + Math.round(values[offset]) + " " + Math.round(values[offset + 1]) + " " + Math.round(values[offset + 2]);
+        return alpha === undefined ? value + ")" : value + " / " + alpha + ")";
+      }
+
+      function resizeCanvas() {
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = canvas.clientWidth;
+        height = canvas.clientHeight;
+        canvas.width = Math.round(width * dpr);
+        canvas.height = Math.round(height * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        stars = Array.from({ length: Math.max(40, Math.round(width / 14)) }, function (_, i) {
+          return {
+            x: ((i * 67.31) % 100) / 100,
+            y: ((i * 37.73) % 38) / 100,
+            r: 0.35 + ((i * 17) % 9) / 10,
+            phase: (i * 0.47) % 6.28
+          };
+        });
+        draw(performance.now());
+      }
+
+      function mountainPath(baseY, amplitude, phase, detail) {
+        ctx.beginPath();
+        ctx.moveTo(-20, height);
+        ctx.lineTo(-20, baseY);
+        for (var x = -20; x <= width + 30; x += detail) {
+          var normalized = x / Math.max(width, 1);
+          var profile =
+            Math.sin(normalized * 8.2 + phase) * 0.32 +
+            Math.sin(normalized * 17.1 + phase * 1.7) * 0.18 +
+            Math.sin(normalized * 3.1 + 1.2) * 0.52;
+          var cadillac = Math.exp(-Math.pow((normalized - 0.3) / 0.15, 2)) * 0.9;
+          ctx.lineTo(x, baseY - amplitude * (profile + cadillac));
+        }
+        ctx.lineTo(width + 30, height);
+        ctx.closePath();
+      }
+
+      function draw(now) {
+        for (var p = 0; p < currentPalette.length; p += 1) {
+          currentPalette[p] += (targetPalette[p] - currentPalette[p]) * (reduceMotion ? 1 : 0.035);
+        }
+
+        var t = reduceMotion ? 0 : (now - start) / 1000;
+        var horizonY = height * 0.56;
+        var sky = ctx.createLinearGradient(0, 0, 0, horizonY + 120);
+        sky.addColorStop(0, rgb(currentPalette, 0));
+        sky.addColorStop(0.58, rgb(currentPalette, 0));
+        sky.addColorStop(1, rgb(currentPalette, 3));
+        ctx.fillStyle = sky;
+        ctx.fillRect(0, 0, width, height);
+
+        var starFade = Math.max(0.08, Math.min(0.72, 0.84 - currentPalette[12]));
+        stars.forEach(function (star) {
+          var shimmer = 0.5 + Math.sin(t * 0.6 + star.phase) * 0.22;
+          ctx.beginPath();
+          ctx.fillStyle = "rgba(244, 239, 221," + (starFade * shimmer) + ")";
+          ctx.arc(star.x * width, star.y * height, star.r, 0, Math.PI * 2);
+          ctx.fill();
+        });
+
+        var sunX = width * (width < 700 ? 0.72 : 0.76);
+        var sunY = height * currentPalette[12];
+        var glow = ctx.createRadialGradient(sunX, sunY, 0, sunX, sunY, Math.min(width, height) * 0.27);
+        glow.addColorStop(0, rgb(currentPalette, 9, 0.52));
+        glow.addColorStop(0.22, rgb(currentPalette, 9, 0.22));
+        glow.addColorStop(1, rgb(currentPalette, 9, 0));
+        ctx.fillStyle = glow;
+        ctx.fillRect(0, 0, width, height);
+
+        ctx.beginPath();
+        ctx.fillStyle = rgb(currentPalette, 9);
+        ctx.shadowColor = rgb(currentPalette, 9);
+        ctx.shadowBlur = 32;
+        ctx.arc(sunX, sunY, Math.max(28, Math.min(width, height) * 0.052), 0, Math.PI * 2);
+        ctx.fill();
+        ctx.shadowBlur = 0;
+
+        mountainPath(horizonY + 50, 96, 0.5, 24);
+        ctx.fillStyle = "rgba(15, 39, 50, 0.64)";
+        ctx.fill();
+        mountainPath(horizonY + 92, 122, 1.3, 20);
+        ctx.fillStyle = "rgba(7, 25, 36, 0.9)";
+        ctx.fill();
+
+        var ocean = ctx.createLinearGradient(0, horizonY + 80, 0, height);
+        ocean.addColorStop(0, rgb(currentPalette, 6, 0.83));
+        ocean.addColorStop(1, "rgb(5 20 31)");
+        ctx.fillStyle = ocean;
+        ctx.fillRect(0, horizonY + 82, width, height - horizonY - 82);
+
+        ctx.lineWidth = 1;
+        for (var wave = 0; wave < 18; wave += 1) {
+          var waveY = horizonY + 100 + wave * ((height - horizonY - 90) / 18);
+          ctx.beginPath();
+          for (var wx = -10; wx <= width + 10; wx += 18) {
+            var wy = waveY + Math.sin(wx * 0.014 + t * (0.12 + wave * 0.006) + wave) * (1.2 + wave * 0.1);
+            if (wx === -10) ctx.moveTo(wx, wy); else ctx.lineTo(wx, wy);
+          }
+          ctx.strokeStyle = "rgba(185, 211, 208," + (0.035 + wave * 0.0025) + ")";
+          ctx.stroke();
+        }
+
+        var reflection = ctx.createLinearGradient(sunX, sunY + 30, sunX, height);
+        reflection.addColorStop(0, rgb(currentPalette, 9, 0.16));
+        reflection.addColorStop(1, rgb(currentPalette, 9, 0));
+        ctx.beginPath();
+        ctx.moveTo(sunX - 12, horizonY + 84);
+        ctx.lineTo(sunX + 12, horizonY + 84);
+        ctx.lineTo(sunX + width * 0.09, height);
+        ctx.lineTo(sunX - width * 0.09, height);
+        ctx.closePath();
+        ctx.fillStyle = reflection;
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.moveTo(-40, height);
+        ctx.lineTo(-40, height * 0.84);
+        ctx.quadraticCurveTo(width * 0.06, height * 0.75, width * 0.14, height * 0.9);
+        ctx.quadraticCurveTo(width * 0.18, height * 0.96, width * 0.27, height);
+        ctx.closePath();
+        ctx.fillStyle = "#05111c";
+        ctx.fill();
+
+        if (!reduceMotion) requestAnimationFrame(draw);
+      }
+
+      function setSeason(key) {
+        var season = seasons[key];
+        active = key;
+        targetPalette = paletteFor(season);
+        document.documentElement.style.setProperty("--accent", season.accent);
+        document.documentElement.style.setProperty("--accent-2", season.accent2);
+        document.getElementById("heroWindow").textContent = season.window;
+        document.getElementById("heroTime").textContent = season.time;
+        document.getElementById("heroScore").textContent = season.score;
+        document.getElementById("heroLabel").textContent = season.label;
+        document.getElementById("heroVerdict").textContent = season.verdict;
+        document.getElementById("heroDek").textContent = season.dek;
+        document.getElementById("scoreLine").style.width = (Number(season.score) * 10) + "%";
+        document.getElementById("seasonAnnouncement").textContent = "Previewing " + season.window + ". " + season.label + ".";
+
+        document.querySelectorAll(".season-tab").forEach(function (tab) {
+          tab.setAttribute("aria-selected", String(tab.dataset.season === key));
+        });
+        document.querySelectorAll(".season-card").forEach(function (card) {
+          card.classList.toggle("is-active", card.dataset.cardSeason === key);
+        });
+
+        if (reduceMotion) draw(performance.now());
+      }
+
+      document.querySelectorAll(".season-tab").forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          setSeason(tab.dataset.season);
+          document.querySelector('[data-card-season="' + tab.dataset.season + '"]').scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
+        });
+      });
+
+      document.querySelectorAll(".season-card").forEach(function (card) {
+        card.addEventListener("click", function () {
+          setSeason(card.dataset.cardSeason);
+        });
+      });
+
+      document.getElementById("printButton").addEventListener("click", function () {
+        window.print();
+      });
+
+      document.getElementById("shareButton").addEventListener("click", function () {
+        var data = {
+          title: document.title,
+          text: "When to visit Acadia for sunrise: a seasonal field guide.",
+          url: window.location.href
+        };
+        if (navigator.share) {
+          navigator.share(data).catch(function () {});
+          return;
+        }
+        navigator.clipboard.writeText(window.location.href).then(function () {
+          var button = document.getElementById("shareButton");
+          var original = button.textContent;
+          button.textContent = "Link copied";
+          window.setTimeout(function () { button.textContent = original; }, 1800);
+        });
+      });
+
+      var revealObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      document.querySelectorAll(".reveal").forEach(function (item, index) {
+        item.style.transitionDelay = Math.min(index % 4, 3) * 70 + "ms";
+        revealObserver.observe(item);
+      });
+
+      window.addEventListener("resize", resizeCanvas, { passive: true });
+      resizeCanvas();
+      setSeason("october");
+    })();
+  </script>
+</body>
+</html>
